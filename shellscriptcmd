@@ -1,0 +1,31 @@
+Here are the practical steps Vikas demonstrated one by one in the session:
+
+Step 1 - Create a VM
+Vikas used Google Cloud and created an Ubuntu 24.4 LTS version VM with 10GB storage and allowed network traffic. He connected to it via SSH.
+
+Step 2 - Check the Shell
+After connecting, he ran "sudo -i" and checked the available shell using a command to confirm Bash shell (bin/bash) was available.
+
+Step 3 - Create First Shell Script (Basic)
+He took 5 Linux commands from students (ls, ps, touch, pwd, df -h). He opened a file using VI editor, named it umesh.sh, pressed I for insert mode, pasted the 5 commands, then pressed Escape and typed :wq to save.
+
+Step 4 - Give Execute Permission
+He ran "chmod +x umesh.sh" because by default a newly created file does not have executable permission. He verified using "ls -l".
+
+Step 5 - Run the Script
+He ran "./umesh.sh" and the script executed all 5 commands one by one automatically.
+
+Step 6 - Create a Monitoring Script
+He wrote a script with monitoring commands like uptime, free, df -h, uname, du -sh. He saved it as monitor.sh, gave permission with chmod +x, and ran it.
+
+Step 7 - Beautify the Script using AI
+He used AI to add echo lines with stars (echo "***") between commands to make the output readable and formatted. He saved it as monit2.sh and ran it to show a cleaner system monitoring report.
+
+Step 8 - Use Variables in Script
+He created a new script (1.sh) where he defined a variable like: SANWAR="This is my shell script after 2010" and then called it using echo $SANWAR. He showed that dollar sign is used to call a variable.
+
+Step 9 - Call Command Inside String
+In script 2.sh, he showed how to call a Linux command inside a double-quoted string using dollar sign, for example: echo "My name is $(whoami)". The output printed the actual username (root).
+
+Step 10 - Execute and Verify
+Each script was saved, given execute permission with chmod +x, and run using ./filename.sh to verify the output.
