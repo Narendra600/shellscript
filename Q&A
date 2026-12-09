@@ -1,0 +1,28 @@
+Here are Q&A based on the session:
+
+Q1: What is a Shell?
+A: Shell is a component of the operating system that interacts with users. It takes user input, communicates with the kernel, and gets resources from hardware to perform tasks. It acts as an upper layer between the user and the operating system.
+
+Q2: What are the types of shells?
+A: The main types are Bash Shell (Bourne Again Shell), Bourne Shell, C Shell (CSH), and KSH (Korn Shell). Bash Shell is the most commonly used, with approximately 98% of companies using it for automation.
+
+Q3: What is a Shell Script?
+A: A shell script is a file containing multiple Linux commands written in order and executed sequentially. It is used to automate repetitive tasks.
+
+Q4: How do you create and run a shell script?
+A: Create a file with .sh extension using a text editor like VI. Add commands, save the file, give executable permission using chmod plus x filename.sh, then run it using dot slash filename.sh.
+
+Q5: Why is executable permission required even for the file owner?
+A: By default, when a file is created, the owner does not get executable permission. This is for security purposes. The default file permission is 644 (based on umask value 022), so executable permission must be manually assigned using chmod.
+
+Q6: What is the purpose of the shebang line (#!/bin/bash)?
+A: Although it looks like a comment, it tells the system which interpreter to use for running the script. Without it, the system picks a default interpreter. It is best practice to always include it.
+
+Q7: How do you define and use a variable in a shell script?
+A: Define a variable by writing variablename=value with no spaces. Call it using dollar sign followed by the variable name. Example: name="Vikas" then echo dollar name prints Vikas.
+
+Q8: How do you take user input in a shell script?
+A: Use the read command. Example: read -p "Enter your email: " email. This waits for user input and stores it in the variable email, which can then be used further in the script.
+
+Q9: What is the benefit of shell scripting?
+A: It automates repetitive tasks, saves time, reduces manual effort, and can be scheduled to run automatically even at night without human intervention.
