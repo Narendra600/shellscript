@@ -26,3 +26,38 @@ A: Use the read command. Example: read -p "Enter your email: " email. This waits
 
 Q9: What is the benefit of shell scripting?
 A: It automates repetitive tasks, saves time, reduces manual effort, and can be scheduled to run automatically even at night without human intervention.
+
+
+
+
+Here are Q&A based on the shell scripts practiced in the session:
+
+Q1: What is a Shell Script?
+A: A shell script is a file containing multiple Linux commands written in order, which are executed sequentially to automate tasks.
+
+Q2: What is the first line written in a shell script and why?
+A: The first line is #!/bin/bash (called shebang or hashbang). It tells the system which interpreter to use for executing the script.
+
+Q3: What command is used to give executable permission to a script?
+A: chmod +x filename.sh is used to give executable permission.
+
+Q4: How do you run a shell script?
+A: Using ./filename.sh from the terminal after giving executable permission.
+
+Q5: What is the echo command used for in shell scripting?
+A: echo is used to print output to the screen, similar to print statements in other programming languages.
+
+Q6: How do you define and call a variable in shell script?
+A: Define it as: varname="value" and call it using: echo $varname
+
+Q7: How do you take user input in a shell script?
+A: Using the read command. Example: read -p "Enter your email: " email, then use echo "Welcome $email"
+
+Q8: How do you perform arithmetic operations in shell script?
+A: Using double parentheses. Example: sum=$((10+5)), then echo $sum will print 15.
+
+Q9: How do you redirect script output to a file?
+A: Using > to create/overwrite a file, or >> to append to an existing file. Example: date >> info.txt
+
+Q10: What is the practical use case of a monitoring shell script?
+A: A monitoring script can combine commands like uptime, free, df -h, ps, uname to collect system information automatically, saving engineers from running each command manually every hour.
