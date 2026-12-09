@@ -1,0 +1,23 @@
+Here is a summary of the session:
+
+The session was Day 5 of Automation (Module 6, Batch 45) focused on Shell Scripting. The instructor Vikas covered the following topics:
+
+What is Shell: Shell is the component of the operating system that interacts with users. It acts as an upper layer, taking user input and communicating with the kernel and hardware.
+
+Types of Shell: Bourne Shell, Bash Shell, C Shell (CSH), and Korn Shell (KSH) were discussed. Bash Shell is the most commonly used, with around 98% of companies using it for automation.
+
+How to Find the Shell: A command can be run to identify the current shell. Ubuntu LTS version was recommended for practice, and Google Cloud was used to create a VM.
+
+What is Shell Scripting: A file containing multiple Linux commands executed in order is called a Shell Script. It is used for automation, so instead of running 10 commands manually, they can be placed in a single file and executed at once.
+
+Creating and Running a Shell Script: Students were shown how to create a .sh file using the VI editor, write Linux commands inside it (like ls, ps, touch, pwd, df), save it, give executable permission using chmod +x, and run it using ./filename.sh.
+
+Shebang (#!/bin/bash): The purpose of the shebang line was discussed. It tells the system which interpreter to use. Without it, the system picks the default shell. It is considered best practice to include it.
+
+Monitoring Script Example: A basic monitoring script was created with commands like uptime, free, df, uname, and du. The script was then beautified using echo statements with stars for better readability, which is useful for non-technical managers.
+
+Key Interview Point: If one command fails in a shell script, the script continues executing the next commands by default. This was highlighted as a common interview question.
+
+File Permission Concept: By default, a newly created file does not have executable permission even for the owner. The default umask value (022) gives 644 permission, so executable permission must be manually assigned using chmod.
+
+Students were given practice time to write their own shell scripts with 3 to 5 commands.
