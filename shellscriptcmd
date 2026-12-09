@@ -58,3 +58,57 @@ Lists logged-in users
 Shows running processes
 Saves all this output into a file
 The main learning point was that shell scripts can be made interactive by taking user input using the "read" command, which is similar to how websites ask for your name or email and then display a personalized message. This is a basic but important concept in shell scripting and automation.
+
+
+
+
+
+
+Based on the practical session, here are the key scripts used:
+
+Script 1 - Basic Shell Script (umesh.sh):
+#!/bin/bash
+ls
+ps
+touch patel
+pwd
+df -h
+
+Script 2 - Monitoring Script (monit.sh):
+#!/bin/bash
+uptime
+free
+du -sh
+df -h
+uname -a
+
+Script 3 - Variable Example (1.sh):
+#!/bin/bash
+echo "This is a shell script"
+ls
+echo "I am done running LS command"
+SAMVAR="This is my shell script after 2010"
+echo $SAMVAR
+
+Script 4 - Arithmetic Example (a.sh):
+#!/bin/bash
+SUM=$((10+5))
+echo $SUM
+
+Script 5 - User Input Example (read.sh):
+#!/bin/bash
+read -p "Enter your email: " EMAIL
+echo "Welcome $EMAIL"
+
+Script 6 - Assignment Script:
+#!/bin/bash
+date
+who
+ps aux
+
+Steps to run any script:
+
+Create file with .sh extension using vi editor
+Give executable permission: chmod +x filename.sh
+Run the script: ./filename.sh
+Note: Always add #!/bin/bash (shebang) at the top of the script to define the interpreter. The >> operator was also discussed to append output to a file instead of overwriting it.
