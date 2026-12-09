@@ -29,3 +29,32 @@ In script 2.sh, he showed how to call a Linux command inside a double-quoted str
 
 Step 10 - Execute and Verify
 Each script was saved, given execute permission with chmod +x, and run using ./filename.sh to verify the output.
+
+
+
+
+Here is an explanation of the last practical done by Vikas in the session:
+
+Vikas demonstrated a Shell Script that takes user input using the "read" command. The practical was about how a shell script can accept input from a user at runtime.
+
+What the script did:
+
+It used the "read" command with a prompt message like "Enter your email". This made the script wait and ask the user to type something.
+
+When the user entered their email (for example, amit@gmail.com), the script stored that input into a variable called "email".
+
+Then using the "echo" command, the script printed a welcome message like "Welcome amit@gmail.com".
+
+Key concepts covered in this practical:
+
+The "read" command is used to take input from the user during script execution.
+The input value gets stored in a variable.
+To call or print a variable, you use the dollar sign before the variable name (for example, $email).
+Double quotes in echo allow you to mix plain text with variable values.
+Vikas also gave an assignment at the end asking students to write a script that:
+
+Shows current date and time
+Lists logged-in users
+Shows running processes
+Saves all this output into a file
+The main learning point was that shell scripts can be made interactive by taking user input using the "read" command, which is similar to how websites ask for your name or email and then display a personalized message. This is a basic but important concept in shell scripting and automation.
